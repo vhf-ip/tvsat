@@ -25,8 +25,8 @@ https://iptv-resolver.cyberasuskarim.workers.dev/stream/l-univers-et-ses-mystere
 #EXTVLCOPT:http-referrer=https://www.stream4free.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 https://iptv-resolver.cyberasuskarim.workers.dev/stream/nature-hd.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/d17xTvzp/Logo-spatial-Pluto-TV-Inside.png" id="PlutoTVInside.de@FR" group-title="Docs & Replay",Pluto TV Inside
-https://jmp2.uk/plu-5f8ed3892ed7bb000741a1d2.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d17xTvzp/Logo-spatial-Pluto-TV-Inside.png" tvg-id="PlutoTVInside.de@FR" group-title="Docs & Replay",Pluto TV Inside
+https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/PlutoTVInside.de.m3u8
 #EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/edito/attachment/animation/tile/imgrectangle1920RMCWowmin.jpg" tvg-country="France" group-title="Docs & Replay",RMC Wow
 https://iptv-resolver.cyberasuskarim.workers.dev/master?url=https%3A%2F%2Fd225rs9gbjxb5j.cloudfront.net%2Fv1%2Fmaster%2F3722c60a815c199d9c0ef36c5b73da68a62b09d1%2Fcc-bdlabwqcrqc2n%2FRMC_Wow_FR.m3u8
 #EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/edito/attachment/animation/tile/imgrectangle1920RMCMecanicmin.jpg" tvg-country="France" group-title="Docs & Replay",RMC Mecanic
@@ -97,12 +97,12 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00090-blueantmedia-naturetime-samsu
 https://44cd3c95.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX1RlcnJhTWF0ZXJXSUxERlJfSExT/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ea/Logo_the_explorer_bleu.svg/revision/latest" tvg-country="France" group-title="Docs & Replay",The Explorers
 https://iptv-resolver.cyberasuskarim.workers.dev/tvradiozap?url=https%3A%2F%2Fstreams2.sofast.tv%2Fptnr-whaletv%2Ftitle-THE_EXPLORERS_FRE_WHALETV%2Fv1%2Fmaster%2F611d79b11b77e2f571934fd80ca1413453772ac7%2F162b99f9-461b-4657-b6da-8674273e29d6%2Fmanifest.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/60925a44f0350600075a1fdc/colorLogoPNG.png" group-title="Docs & Replay",Pluto TV Animaux
-https://jmp2.uk/plu-60925a44f0350600075a1fdc.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/611e7811eb9daf000764cbfd/colorLogoPNG.png" group-title="Docs & Replay",Pluto TV Aventure
-https://jmp2.uk/plu-611e7811eb9daf000764cbfd.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/611e771e2f5f180007002224/colorLogoPNG.png" group-title="Docs & Replay",Pluto TV Histoire (720p)
-https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/60925a44f0350600075a1fdc/colorLogoPNG.png" tvg-id="PlutoTVAnimaux.de@FR" group-title="Docs & Replay",Pluto TV Animaux
+https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/PlutoTVAnimaux.de.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/611e7811eb9daf000764cbfd/colorLogoPNG.png" tvg-id="PlutoTVAventure.de@FR" group-title="Docs & Replay",Pluto TV Aventure
+https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/PlutoTVAventure.de.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/611e771e2f5f180007002224/colorLogoPNG.png" tvg-id="PlutoTVHistoire.de@FR" group-title="Docs & Replay",Pluto TV Histoire (720p)
+https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/PlutoTVHistoire.de.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/680291e38e1ff89c2427aefd/featuredImage_1749650211199.jpg?auto=&ixlib=react-9.1.5&w=448&h=248&dpr=2&q=20" tvg-country="France" group-title="Docs & Replay",Voyages et Saveurs
 https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8
 #EXTINF:-1 tvg-logo="https://tvradiozap.eu/tv/logos/voyages+.png" tvg-country="France" group-title="Docs & Replay",Voyages+
@@ -125,8 +125,8 @@ https://amg01821-amg01821c40-rakuten-fr-10668.playouts.now.amagi.tv/ts-eu-w1-n2/
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99994449
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8Zx6dA7.png" group-title="Docs & Replay",Dossiers FBI
 https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6683cd2fca74680008772545/colorLogoPNG_1747399523793.png" group-title="Docs & Replay",Investigation by Pluto TV
-https://jmp2.uk/plu-6683cd2fca74680008772545.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6683cd2fca74680008772545/colorLogoPNG_1747399523793.png" tvg-id="InvestigationbyPlutoTV.de@FR" group-title="Docs & Replay",Investigation by Pluto TV
+https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/InvestigationbyPlutoTV.de.m3u8
 #EXTINF:-1 tvg-logo="https://img1.oqee.net/channel_pictures/3738/w300" tvg-country="France" group-title="Docs & Replay",Crime Enquêtes & Faits divers
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=15081
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/vtrC6nCoyDw/hq720.jpg" group-title="Docs & Replay",Enquêtes Criminelles (720p)
