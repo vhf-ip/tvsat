@@ -5,7 +5,7 @@ https://iptv-resolver.cyberasuskarim.workers.dev/doubo?url=http%3A%2F%2Fedge02.c
 #EXTINF:-1 tvg-logo="https://i.imgur.com/h09sbN0.png" tvg-id="PlanetePlusAventure.fr@SD" group-title="Docs & Replay",Planete+ Aventure (1080p)
 https://iptv-resolver.cyberasuskarim.workers.dev/doubo?url=http%3A%2F%2Fedge02.cdn.omxx.net%2Flive%2Ffr%2Ffr%2Funit%2Fplanete_a_e_hd%2Ftracks-v1a1%2Fmono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xGGBbun.png" tvg-id="PlanetePlusCrime.fr@SD" group-title="Docs & Replay",Planete+ Crime (1080p)
-https://iptv-resolver.cyberasuskarim.workers.dev/doubo?url=http%3A%2F%2Fedge02.cdn.omxx.net%2Flive%2Ffr%2Ffr%2Funit%2Fplan_te_crime%2Ftracks-v1a1%2Fplaylist.m3u8
+https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/PlanetePlusCrime.fr.m3u8
 #EXTINF:-1 tvg-id="FR2400001TP" tvg-name="BBC Top Gear France" tvg-language="fr" tvg-country="FR" tvg-logo="https://logos-world.net/wp-content/uploads/2023/04/Top-Gear-Logo-2002.png" group-title="Docs & Replay",BBC Top Gear France (1080p)
 https://amg00793-amg00793c45-rakuten-fr-5539.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3900002FW_20260310T031715SQUARE.png" tvg-country="France" group-title="Docs & Replay",Au coeur du danger
@@ -53,11 +53,11 @@ https://iptv-resolver.cyberasuskarim.workers.dev/doubo?url=https%3A%2F%2Fn-2-1.e
 #EXTINF:-1 tvg-id="CrimeDistrict.fr@SD" group-title="Docs & Replay" tvg-logo="https://i.imgur.com/WQJ6Lbk.png",Crime District (540p)
 https://iptv-resolver.cyberasuskarim.workers.dev/proxy?url=https%3A%2F%2Fn-5-1.eu.cdn-redge.media%2Flivehls%2Foeu%2Fmt%2Flive%2Fcrime_district%2Flive.livx%2Fplaylist.m3u8
 #EXTINF:-1 tvg-id="ScienceVieTV.fr@SD" group-title="Docs & Replay" tvg-logo="https://i.imgur.com/9ELsSMI.png",Science & Vie TV (720p)
-https://iptv-resolver.cyberasuskarim.workers.dev/doubo?url=https%3A%2F%2Fn-5-1.eu.cdn-redge.media%2Flivehls%2Foeu%2Fmt%2Flive%2Fscience_et_vie%2Flive.livx%2Fplaylist.m3u8%3Fbitrate%3D1192000%26audioId%3D1%26videoId%3D12
+https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/ScienceVieTV.fr.m3u8
 #EXTINF:-1 tvg-id="HistoireTV.fr@SD" group-title="Docs & Replay" tvg-logo="https://i.imgur.com/hxuJXll.png",Histoire TV (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ToutelHistoire.fr@SD" group-title="Docs & Replay" tvg-logo="https://i.imgur.com/xRfyQYn.png",Toute l'Histoire (720p)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8
+https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/ToutelHistoire.fr.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC3900003ZH_20260616T034218SQUARE.png&h=250" tvg-country="France" group-title="Docs & Replay",Bons plans & Arnaques
 https://d1mdvi698umja9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-kuib43fy5umqi-ssai-prd/mgg.m3u8
 #EXTINF:-1 channel-id="FR2600010LM" tvg-id="FR2600010LM" tvg-chno="4427" tvg-name="C'est pas sorcier" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600010LM_20260929T041436SQUARE.png" group-title="Docs & Replay",C'est pas sorcier
