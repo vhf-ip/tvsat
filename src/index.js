@@ -2,6 +2,13 @@ const BASE_URL = "https://www.stream4free.tv";
 const DOUBO_BASE_URL = "https://doubo.tv";
 const TVRADIOZAP_BASE_URL = "https://tvradiozap.eu";
 
+const IPTVORG_INDEX_URL = "https://iptv-org.github.io/api/streams.json";
+const IPTVORG_CACHE_TTL_MS = 6 * 60 * 60 * 1000; // 6h
+const IPTVORG_MAX_CHECKS = 5;
+
+let iptvOrgMemCache = { ts: 0, streams: [] };
+const iptvOrgPickedCache = new Map(); // channelId -> { url, ts }
+
 const UA =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36";
 
@@ -313,8 +320,88 @@ async function handleProxy(rawTarget) {
   }
 }
 
+// --- Fonctions IPTV-org (auto-renouvellement) ---
+async function isIptvOrgStreamAlive(streamUrl) {
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 3500);
+  try {
+    const res = await fetch(streamUrl, {
+      method: "GET",
+      headers: {
+        "User-Agent": UA,
+        Range: "bytes=0-1024",
+      },
+      redirect: "follow",
+      signal: controller.signal,
+    });
+    return res.ok;
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(timeout);
+  }
+}
+
+async function getIptvOrgStreams() {
+  const now = Date.now();
+  if (
+    iptvOrgMemCache.streams.length &&
+    now - iptvOrgMemCache.ts < IPTVORG_CACHE_TTL_MS
+  ) {
+    return iptvOrgMemCache.streams;
+  }
+
+  const res = await fetch(IPTVORG_INDEX_URL, {
+    headers: { "User-Agent": UA },
+    cf: { cacheTtl: 3600, cacheEverything: true },
+  });
+  if (!res.ok) return iptvOrgMemCache.streams;
+
+  const data = await res.json();
+  const filtered = Array.isArray(data)
+    ? data.filter((item) => item && item.channel && item.url)
+    : [];
+
+  iptvOrgMemCache = { ts: now, streams: filtered };
+  return filtered;
+}
+
+async function resolveIptvOrgChannel(channelId, env) {
+  const kvKey = `iptvorg:url:${channelId}`;
+  const now = Date.now();
+
+  let candidateUrl = null;
+  const memEntry = iptvOrgPickedCache.get(channelId);
+  if (memEntry && now - memEntry.ts < 24 * 60 * 60 * 1000) {
+    candidateUrl = memEntry.url;
+  } else if (env?.IPTV_KV) {
+    candidateUrl = await env.IPTV_KV.get(kvKey);
+  }
+
+  if (candidateUrl && (await isIptvOrgStreamAlive(candidateUrl))) {
+    return candidateUrl;
+  }
+
+  const allStreams = await getIptvOrgStreams();
+  const matches = allStreams.filter(
+    (s) => String(s.channel).toLowerCase() === channelId.toLowerCase()
+  );
+
+  for (const item of matches.slice(0, IPTVORG_MAX_CHECKS)) {
+    if (await isIptvOrgStreamAlive(item.url)) {
+      iptvOrgPickedCache.set(channelId, { url: item.url, ts: now });
+      if (env?.IPTV_KV) {
+        await env.IPTV_KV.put(kvKey, item.url, { expirationTtl: 86400 });
+      }
+      return item.url;
+    }
+  }
+
+  return null;
+}
+
 export default {
-  async fetch(request) {
+  async fetch(request, env) {
     if (request.method === "OPTIONS") {
       return new Response(null, { status: 204, headers: CORS_HEADERS });
     }
@@ -334,12 +421,14 @@ export default {
             "/doubo",
             "/tvradiozap",
             "/tvradiozap/:slug.m3u8",
+            "/iptvorg/:channelId.m3u8",
             "/proxy",
           ],
           sources: {
             base: BASE_URL,
             doubo: DOUBO_BASE_URL,
             tvradiozap: TVRADIOZAP_BASE_URL,
+            iptvorg: IPTVORG_INDEX_URL,
           },
         }),
         {
@@ -512,6 +601,29 @@ export default {
         status: 400,
         headers: CORS_HEADERS,
       });
+    }
+
+    // 7. Route IPTV-org avec renouvellement automatique
+    const iptvOrgMatch = pathname.match(/^\/iptvorg\/([a-z0-9._-]+)\.m3u8$/i);
+    if (iptvOrgMatch) {
+      const channelId = decodeURIComponent(iptvOrgMatch[1]);
+      const resolvedUrl = await resolveIptvOrgChannel(channelId, env);
+
+      if (!resolvedUrl) {
+        return new Response("IPTV-org stream unavailable", {
+          status: 502,
+          headers: CORS_HEADERS,
+        });
+      }
+
+      if (url.searchParams.get("proxy") === "1") {
+        return handlePlaylistOrSegment(url.origin, resolvedUrl, {
+          "User-Agent": UA,
+          Accept: "*/*",
+        });
+      }
+
+      return redirect302(resolvedUrl);
     }
 
     return new Response("Not found", { status: 404, headers: CORS_HEADERS });
