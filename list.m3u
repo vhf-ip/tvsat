@@ -1,7 +1,10 @@
 #EXTM3U url-tvg="https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/fr.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epg.pw/xmltv/epg_FR.xml.gz,https://epg.pw/xmltv/epg_AR.xml.gz"
 #######################################################################################Docs & Replay#######################################################################################################
+#EXTINF:-1 tvg-id="DiscoveryChannel.fr@SD" group-title="Docs & Replay",Discovery Channel (1080p)
+https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/DiscoveryChannel.fr.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RMbMGMg.png" tvg-id="PlanetePlus.fr@SD" group-title="Docs & Replay",Planete+ (1080p)
-https://iptv-resolver.cyberasuskarim.workers.dev/doubo?url=http%3A%2F%2Fedge02.cdn.omxx.net%2Flive%2Ffr%2Ffr%2Funit%2Fplanete%2Ftracks-v1a1%2Fplaylist.m3u8
+https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/PlanetePlus.fr.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/h09sbN0.png" tvg-id="PlanetePlusAventure.fr@SD" group-title="Docs & Replay",Planete+ Aventure (1080p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/PlanetePlusAventure.fr.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xGGBbun.png" tvg-id="PlanetePlusCrime.fr@SD" group-title="Docs & Replay",Planete+ Crime (1080p)
@@ -45,17 +48,17 @@ https://iptv-resolver.cyberasuskarim.workers.dev/master?url=https%3A%2F%2Fncdn-l
 #EXTINF:-1 tvg-logo="https://tvradiozap.eu/tv/logos/missionintervention.jpg" tvg-country="France" group-title="Docs & Replay",Mission Intervention
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15226
 #EXTINF:-1 tvg-id="Animaux.fr@SD" group-title="Docs & Replay" tvg-logo="https://i.imgur.com/FM9FVAG.png",Animaux (720p)
-https://iptv-resolver.cyberasuskarim.workers.dev/doubo?url=https%3A%2F%2Fn-2-1.eu.cdn-redge.media%2Flivehls%2Foeu%2Fmt%2Flive%2Fanimaux%2Flive.livx%2Fplaylist.m3u8%3Fbitrate%3D1192000%26audioId%3D1%26videoId%3D12
+https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/Animaux.fr.m3u8
 #EXTINF:-1 tvg-id="ChassePeche.fr@SD" group-title="Docs & Replay" tvg-logo="https://i.imgur.com/ZIS2ZQ1.png",Chasse & Peche (540p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/ChassePeche.fr.m3u8
 #EXTINF:-1 tvg-id="UshuaiaTV.fr@SD" group-title="Docs & Replay" tvg-logo="https://i.imgur.com/WjjlqbP.png",Ushuaia TV (720p)
-https://iptv-resolver.cyberasuskarim.workers.dev/doubo?url=https%3A%2F%2Fn-2-1.eu.cdn-redge.media%2Flivehls%2Foeu%2Fmt%2Flive%2Fushuaia%2Flive.livx%2Fplaylist.m3u8%3Fbitrate%3D5192000%26audioId%3D1%26videoId%3D4
+https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/UshuaiaTV.fr.m3u8
 #EXTINF:-1 tvg-id="CrimeDistrict.fr@SD" group-title="Docs & Replay" tvg-logo="https://i.imgur.com/WQJ6Lbk.png",Crime District (540p)
-https://iptv-resolver.cyberasuskarim.workers.dev/proxy?url=https%3A%2F%2Fn-5-1.eu.cdn-redge.media%2Flivehls%2Foeu%2Fmt%2Flive%2Fcrime_district%2Flive.livx%2Fplaylist.m3u8
+https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/CrimeDistrict.fr.m3u8
 #EXTINF:-1 tvg-id="ScienceVieTV.fr@SD" group-title="Docs & Replay" tvg-logo="https://i.imgur.com/9ELsSMI.png",Science & Vie TV (720p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/ScienceVieTV.fr.m3u8
 #EXTINF:-1 tvg-id="HistoireTV.fr@SD" group-title="Docs & Replay" tvg-logo="https://i.imgur.com/hxuJXll.png",Histoire TV (720p)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8
+https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/HistoireTV.fr.m3u8
 #EXTINF:-1 tvg-id="ToutelHistoire.fr@SD" group-title="Docs & Replay" tvg-logo="https://i.imgur.com/xRfyQYn.png",Toute l'Histoire (720p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/ToutelHistoire.fr.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC3900003ZH_20260616T034218SQUARE.png&h=250" tvg-country="France" group-title="Docs & Replay",Bons plans & Arnaques
