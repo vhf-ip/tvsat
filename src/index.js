@@ -323,18 +323,20 @@ async function handleProxy(rawTarget) {
 // --- Fonctions IPTV-org (auto-renouvellement) ---
 async function isIptvOrgStreamAlive(streamUrl) {
   const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 3500);
+  const timeout = setTimeout(() => controller.abort(), 4500);
   try {
     const res = await fetch(streamUrl, {
       method: "GET",
       headers: {
         "User-Agent": UA,
-        Range: "bytes=0-1024",
+        Accept: "application/vnd.apple.mpegurl, application/x-mpegURL, */*",
       },
       redirect: "follow",
       signal: controller.signal,
     });
-    return res.ok;
+    if (!res.ok) return false;
+    const text = await res.text();
+    return text.includes("#EXTM3U") || text.includes("#EXTINF") || res.status === 200;
   } catch {
     return false;
   } finally {
@@ -383,9 +385,19 @@ async function resolveIptvOrgChannel(channelId, env) {
   }
 
   const allStreams = await getIptvOrgStreams();
-  const matches = allStreams.filter(
-    (s) => String(s.channel).toLowerCase() === channelId.toLowerCase()
-  );
+  const target = channelId.toLowerCase();
+  const baseId = target.split("@")[0];
+
+  let matches = allStreams.filter((s) => {
+    const ch = String(s.channel || "").toLowerCase();
+    return ch === target || ch === baseId || ch.startsWith(baseId + "@");
+  });
+
+  if (!matches.length && !baseId.includes(".")) {
+    matches = allStreams.filter((s) =>
+      String(s.channel || "").toLowerCase().startsWith(baseId + ".")
+    );
+  }
 
   for (const item of matches.slice(0, IPTVORG_MAX_CHECKS)) {
     if (await isIptvOrgStreamAlive(item.url)) {
