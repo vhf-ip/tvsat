@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/fr.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epg.pw/xmltv/epg_FR.xml.gz,https://epg.pw/xmltv/epg_AR.xml.gz"
+#EXTM3U url-tvg="https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/fr.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epg.pw/xmltv/epg_FR.xml.gz,https://epg.pw/xmltv/epg_AR.xml.gz,https://epg.kanya.io/us/guide.xml.gz"
 #######################################################################################Docs & Replay#######################################################################################################
 #EXTINF:-1 tvg-id="DiscoveryChannel.fr@SD" group-title="Docs & Replay",Discovery Channel (1080p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/DiscoveryChannel.fr.m3u8
