@@ -45,6 +45,8 @@ https://iptv-resolver.cyberasuskarim.workers.dev/master?url=https%3A%2F%2Fd15aro
 https://iptv-resolver.cyberasuskarim.workers.dev/master?url=https%3A%2F%2Fdltlq2xit8olv.cloudfront.net%2Fv1%2Fmaster%2F3722c60a815c199d9c0ef36c5b73da68a62b09d1%2Fcc-htbn65lnpv00c%2FJirai_dormir_chez_vous_FR.m3u8
 #EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/edito/attachment/animation/tile/imgrectangle10920BFMGrandsreportages.jpg" tvg-country="France" group-title="Docs & Replay",BFM Grands Reportages
 https://iptv-resolver.cyberasuskarim.workers.dev/master?url=https%3A%2F%2Fncdn-live-bfm.pfd.sfr.net%2Fshls%2FLIVE%24BFM_GRANDSREPORTAGES%2Findex.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/France_5_2018.svg/langfr-1920px-France_5_2018.svg.png" tvg-id="France5.fr@SD" group-title="Cinéma & +",France 5 (1080p)
+https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/France5.fr.m3u8
 #EXTINF:-1 tvg-logo="https://tvradiozap.eu/tv/logos/missionintervention.jpg" tvg-country="France" group-title="Docs & Replay",Mission Intervention
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15226
 #EXTINF:-1 tvg-id="Animaux.fr@SD" group-title="Docs & Replay" tvg-logo="https://i.imgur.com/FM9FVAG.png",Animaux (720p)
@@ -175,7 +177,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/France_4_2018.svg/330px-France_4_2018.svg.png" tvg-id="France4.fr@SD" group-title="Cinéma & +",France 4 (1080p)
 https://iptv-resolver.cyberasuskarim.workers.dev/doubo?url=https%3A%2F%2Fn-2-1.eu.cdn-redge.media%2Flivehls%2Foeu%2Fmt%2Flive%2Ffrance_4%2Flive.livx%2Fplaylist.m3u8%3Fbitrate%3D5192000%26audioId%3D1%26videoId%3D4
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/France_5_2018.svg/langfr-1920px-France_5_2018.svg.png" tvg-id="France5.fr@SD" group-title="Cinéma & +",France 5 (1080p)
-https://iptv-resolver.cyberasuskarim.workers.dev/stream/france-5-live.m3u8
+https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/France5.fr.m3u8
 #EXTINF:-1 tvg-id="TMC.fr@SD" group-title="Cinéma & +" tvg-logo="https://i.postimg.cc/MHGPwB8v/4deb2a7c-f6c9-41e8-8508-4a832ac41a0a.png",TMC (1080p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TFX_logo.svg/330px-TFX_logo.svg.png" tvg-id="TFX.fr@SD" group-title="Cinéma & +",TFX (1080p)
