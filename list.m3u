@@ -45,7 +45,7 @@ https://iptv-resolver.cyberasuskarim.workers.dev/master?url=https%3A%2F%2Fd15aro
 https://iptv-resolver.cyberasuskarim.workers.dev/master?url=https%3A%2F%2Fdltlq2xit8olv.cloudfront.net%2Fv1%2Fmaster%2F3722c60a815c199d9c0ef36c5b73da68a62b09d1%2Fcc-htbn65lnpv00c%2FJirai_dormir_chez_vous_FR.m3u8
 #EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/edito/attachment/animation/tile/imgrectangle10920BFMGrandsreportages.jpg" tvg-country="France" group-title="Docs & Replay",BFM Grands Reportages
 https://iptv-resolver.cyberasuskarim.workers.dev/master?url=https%3A%2F%2Fncdn-live-bfm.pfd.sfr.net%2Fshls%2FLIVE%24BFM_GRANDSREPORTAGES%2Findex.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/France_5_2018.svg/langfr-1920px-France_5_2018.svg.png" tvg-id="France5.fr@SD" group-title="Cinéma & +",France 5 (1080p)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/France_5_2018.svg/langfr-1920px-France_5_2018.svg.png" tvg-id="France5.fr@SD" group-title="Docs & Replay",France 5 (1080p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/France5.fr.m3u8
 #EXTINF:-1 tvg-logo="https://tvradiozap.eu/tv/logos/missionintervention.jpg" tvg-country="France" group-title="Docs & Replay",Mission Intervention
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15226
