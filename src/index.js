@@ -186,10 +186,11 @@ async function handlePlaylistOrSegment(origin, targetUrl, headersObj) {
   });
 }
 
-// --- Nouvelles fonctions (/master ABR) ---
-function rewriteManifest(manifestText, manifestUrl, workerOrigin, useProxy = false) {
+// --- Fonctions /master (ABR) avec support &ref= ---
+function rewriteManifest(manifestText, manifestUrl, workerOrigin, useProxy = false, customRef = "") {
   const base = new URL(manifestUrl);
   const route = useProxy ? "/proxy" : "/doubo";
+  const refParam = customRef ? `&ref=${encodeURIComponent(customRef)}` : "";
 
   return manifestText
     .split(/\r?\n/)
@@ -201,7 +202,7 @@ function rewriteManifest(manifestText, manifestUrl, workerOrigin, useProxy = fal
         return line.replace(/URI="([^"]+)"/g, (_, uri) => {
           try {
             const resolved = unwrapIfProxied(new URL(uri, base).toString());
-            return `URI="${workerOrigin}${route}?url=${encodeURIComponent(resolved)}"`;
+            return `URI="${workerOrigin}${route}?url=${encodeURIComponent(resolved)}${refParam}"`;
           } catch {
             return `URI="${uri}"`;
           }
@@ -210,7 +211,7 @@ function rewriteManifest(manifestText, manifestUrl, workerOrigin, useProxy = fal
 
       try {
         const resolved = unwrapIfProxied(new URL(trimmed, base).toString());
-        return `${workerOrigin}${route}?url=${encodeURIComponent(resolved)}`;
+        return `${workerOrigin}${route}?url=${encodeURIComponent(resolved)}${refParam}`;
       } catch {
         return line;
       }
@@ -218,8 +219,23 @@ function rewriteManifest(manifestText, manifestUrl, workerOrigin, useProxy = fal
     .join("\n");
 }
 
-async function fetchManifestWithHeaders(targetUrl) {
-  const headerSets = [
+async function fetchManifestWithHeaders(targetUrl, customRef = "") {
+  const headerSets = [];
+
+  if (customRef) {
+    let origin = "";
+    try {
+      origin = new URL(customRef).origin;
+    } catch {}
+    headerSets.push({
+      "User-Agent": UA,
+      Accept: "application/vnd.apple.mpegurl, application/x-mpegURL, */*",
+      Referer: customRef,
+      ...(origin ? { Origin: origin } : {}),
+    });
+  }
+
+  headerSets.push(
     {
       "User-Agent": UA,
       Accept: "application/vnd.apple.mpegurl, application/x-mpegURL, */*",
@@ -229,8 +245,8 @@ async function fetchManifestWithHeaders(targetUrl) {
     {
       "User-Agent": UA,
       Accept: "*/*",
-    },
-  ];
+    }
+  );
 
   for (const headers of headerSets) {
     try {
@@ -247,7 +263,7 @@ async function fetchManifestWithHeaders(targetUrl) {
   return { ok: false, text: "", finalUrl: targetUrl };
 }
 
-async function handleMaster(request, rawTarget, useProxy = false) {
+async function handleMaster(request, rawTarget, useProxy = false, customRef = "") {
   const decoded = safeDecode(rawTarget);
   const candidates = [decoded];
 
@@ -259,14 +275,15 @@ async function handleMaster(request, rawTarget, useProxy = false) {
   const origin = new URL(request.url).origin;
 
   for (const candidate of candidates) {
-    const fetched = await fetchManifestWithHeaders(candidate);
+    const fetched = await fetchManifestWithHeaders(candidate, customRef);
     if (!fetched.ok) continue;
 
     const rewritten = rewriteManifest(
       fetched.text,
       fetched.finalUrl,
       origin,
-      useProxy
+      useProxy,
+      customRef
     );
 
     return new Response(rewritten, {
@@ -291,16 +308,23 @@ async function handleMaster(request, rawTarget, useProxy = false) {
   );
 }
 
-async function handleProxy(rawTarget) {
+async function handleProxy(rawTarget, customRef = "") {
   const target = unwrapIfProxied(safeDecode(rawTarget));
+  const reqHeaders = {
+    "User-Agent": UA,
+    Accept: "*/*",
+    Referer: customRef || "https://www.doubo.live/",
+  };
+
+  if (customRef) {
+    try {
+      reqHeaders.Origin = new URL(customRef).origin;
+    } catch {}
+  }
 
   try {
     const res = await fetch(target, {
-      headers: {
-        "User-Agent": UA,
-        Accept: "*/*",
-        Referer: "https://www.doubo.live/",
-      },
+      headers: reqHeaders,
       redirect: "follow",
     });
 
@@ -421,6 +445,7 @@ export default {
     const url = new URL(request.url);
     const pathname = url.pathname;
     const rawTarget = url.searchParams.get("url");
+    const customRef = url.searchParams.get("ref") || "";
 
     // 1. Health check
     if (pathname === "/" || pathname === "/health") {
@@ -567,7 +592,7 @@ export default {
       return handlePlaylistOrSegment(url.origin, m3u8Url, headersObj);
     }
 
-    // 4. Nouvelle route /master (ABR)
+    // 4. Route /master (ABR) avec support &ref=
     if (pathname === "/master") {
       if (!rawTarget) {
         return new Response("Missing url parameter", {
@@ -576,7 +601,7 @@ export default {
         });
       }
       const useProxy = url.searchParams.get("proxy") === "1";
-      return handleMaster(request, rawTarget, useProxy);
+      return handleMaster(request, rawTarget, useProxy, customRef);
     }
 
     // 5. Routes /doubo et /tvradiozap (302 pour /master)
@@ -606,7 +631,7 @@ export default {
       }
 
       if (rawTarget) {
-        return handleProxy(rawTarget);
+        return handleProxy(rawTarget, customRef);
       }
 
       return new Response("Missing token or url parameter", {
