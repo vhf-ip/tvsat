@@ -156,18 +156,18 @@ https://tvradiozap.eu/tools/m3u-m3u8.php/para/arte.m3u8
 #EXTINF:-1 tvg-logo="https://fr.webedia-group.com/wp-content/uploads/sites/6/2022/04/5396-epicurieux-orig-5.png" tvg-country="France" group-title="Docs & Replay",Epicurieux
 https://d1dzvywp5tcxbn.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ryq1as86j3gxc/epic.m3u8
 ###################################################################################CINEMA ET PLUS##################################################################
-#EXTINF:-1 tvg-id="TF1.fr@SD" group-title="Cinéma & +" tvg-logo="https://i.postimg.cc/MHGPwB8v/4deb2a7c-f6c9-41e8-8508-4a832ac41a0a.png",TF1 (1080p)
+#EXTINF:-1 tvg-id="TF1.fr@SD" group-title="Cinéma & +" tvg-logo="https://i.imgur.com/QxHt9NC.png",TF1 (1080p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/TF1.fr@SD.m3u8?proxy=1
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/4b/TF1_S%C3%A9ries_Films_logo_2020.svg/330px-TF1_S%C3%A9ries_Films_logo_2020.svg.png" tvg-id="TF1SeriesFilms.fr@SD" group-title="Cinéma & +",TF1 Series Films (1080p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/TF1SeriesFilms.fr@SD.m3u8?proxy=1
-#EXTINF:-1 tvg-id="CStar.fr@SD" group-title="Cinéma & +" tvg-logo="https://i.postimg.cc/MHGPwB8v/4deb2a7c-f6c9-41e8-8508-4a832ac41a0a.png",C Star (720p)
+#EXTINF:-1 tvg-id="CStar.fr@SD" group-title="Cinéma & +" tvg-logo="https://i.imgur.com/w4kAX1V.png",C Star (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="W9.fr@SD" group-title="Cinéma & +" tvg-logo="https://i.postimg.cc/MHGPwB8v/4deb2a7c-f6c9-41e8-8508-4a832ac41a0a.png",W9 (1080p)
+#EXTINF:-1 tvg-id="W9.fr@SD" group-title="Cinéma & +" tvg-logo="https://i.imgur.com/reYeMuE.png",W9 (1080p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/W9.fr@SD.m3u8?proxy=1
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Logo_M6_%282020%2C_fond_clair%29.svg/330px-Logo_M6_%282020%2C_fond_clair%29.svg.png" tvg-id="M6.fr@HD" group-title="Cinéma & +",M6 (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/M6.fr@HD.m3u8?proxy=1
-#EXTINF:-1 tvg-id="Teva.fr@SD" group-title="Cinéma & +" tvg-logo="https://i.postimg.cc/MHGPwB8v/4deb2a7c-f6c9-41e8-8508-4a832ac41a0a.png",Teva (720p)
+#EXTINF:-1 tvg-id="Teva.fr@SD" group-title="Cinéma & +" tvg-logo="https://i.imgur.com/kDW0hN5.png",Teva (720p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/Teva.fr@SD.m3u8?proxy=1
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Logo_de_la_chaine_T18.svg/500px-Logo_de_la_chaine_T18.svg.png" tvg-id="T18.fr@HD" group-title="Cinéma & +",T18 (1080p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/T18.fr@HD.m3u8?proxy=1
@@ -180,30 +180,30 @@ https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/France3.fr@National.m3u
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/France4.fr@SD.m3u8?proxy=1
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/France_5_2018.svg/langfr-1920px-France_5_2018.svg.png" tvg-id="France5.fr@SD" group-title="Cinéma & +",France 5 (1080p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/France5.fr@SD.m3u8?proxy=1
-#EXTINF:-1 tvg-id="TMC.fr@SD" group-title="Cinéma & +" tvg-logo="https://i.postimg.cc/MHGPwB8v/4deb2a7c-f6c9-41e8-8508-4a832ac41a0a.png",TMC (1080p)
+#EXTINF:-1 tvg-id="TMC.fr@SD" group-title="Cinéma & +" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png",TMC (1080p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/TMC.fr@SD.m3u8?proxy=1
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TFX_logo.svg/330px-TFX_logo.svg.png" tvg-id="TFX.fr@SD" group-title="Cinéma & +",TFX (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/d91GcVf.png" tvg-id="TFX.fr@SD" group-title="Cinéma & +",TFX (1080p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/TFX.fr@SD.m3u8?proxy=1
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_NOVO19_-_2025.svg/330px-Logo_NOVO19_-_2025.svg.png" tvg-id="NOVO19.fr@HD" group-title="Cinéma & +",NOVO19 (720p)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_NOVO19_-_2025.svg/960px-Logo_NOVO19_-_2025.svg.png" tvg-id="NOVO19.fr@HD" group-title="Cinéma & +",NOVO19 (720p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/NOVO19.fr@HD.m3u8?proxy=1
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Brut_logo.svg/330px-Brut_logo.svg.png" tvg-country="France" group-title="Cinéma & +",Brut
 https://live-cdn-brut-lg-fr-euw1.cmamedia.bct.nextradiotv.com/master.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_6ter_2016.svg/330px-Logo_6ter_2016.svg.png" tvg-id="6ter.fr@SD" group-title="Cinéma & +",6ter (720p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2nd5Cox.png" tvg-id="6ter.fr@SD" group-title="Cinéma & +",6ter (720p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/6ter.fr@SD.m3u8?proxy=1
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Logo_of_13e_Rue.png/960px-Logo_of_13e_Rue.png" tvg-id="13emeRue.fr@SD" group-title="Cinéma & +",13eme Rue (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://92.5.166.217:3000/direct/1295685361
-#EXTINF:-1 tvg-id="AB1.fr@SD" group-title="Cinéma & +" tvg-logo="https://i.postimg.cc/MHGPwB8v/4deb2a7c-f6c9-41e8-8508-4a832ac41a0a.png",AB1 (720p)
+#EXTINF:-1 tvg-id="AB1.fr@SD" group-title="Cinéma & +" tvg-logo="https://i.imgur.com/9C7UsOe.png",AB1 (720p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/AB1.fr@SD.m3u8?proxy=1
-#EXTINF:-1 tvg-id="Action.fr@SD" group-title="Cinéma & +" tvg-logo="https://i.postimg.cc/MHGPwB8v/4deb2a7c-f6c9-41e8-8508-4a832ac41a0a.png",Action (540p)
+#EXTINF:-1 tvg-id="Action.fr@SD" group-title="Cinéma & +" tvg-logo="https://i.imgur.com/Zv9VsVq.png",Action (540p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/Action.fr@SD.m3u8?proxy=1
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3e/Com%C3%A9die%2B_logo_%C3%A0_l%27antenne.png" tvg-id="ComediePlus.fr@SD" group-title="Cinéma & +",Comedie+ (1080p)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1928514641c723cfdf588b
-#EXTINF:-1 tvg-id="ParisPremiere.fr@SD" group-title="Cinéma & +" tvg-logo="https://i.postimg.cc/MHGPwB8v/4deb2a7c-f6c9-41e8-8508-4a832ac41a0a.png",Paris Premiere (720p)
+#EXTINF:-1 tvg-id="ParisPremiere.fr@SD" group-title="Cinéma & +" tvg-logo="https://i.imgur.com/ily4bEm.png",Paris Premiere (720p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/ParisPremiere.fr@SD.m3u8?proxy=1
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gJsHDJzZ/RTL-9.jpg" tvg-id="RTL9.lu@SD" group-title="Cinéma & +",RTL9 (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBreizh.fr@SD" group-title="Cinéma & +" tvg-logo="https://i.postimg.cc/MHGPwB8v/4deb2a7c-f6c9-41e8-8508-4a832ac41a0a.png",TV Breizh (720p)
+#EXTINF:-1 tvg-id="TVBreizh.fr@SD" group-title="Cinéma & +" tvg-logo="https://i.imgur.com/O8W4yhn.png",TV Breizh (720p)
 https://iptv-resolver.cyberasuskarim.workers.dev/iptvorg/TVBreizh.fr@SD.m3u8?proxy=1
 #EXTINF:-1 tvg-logo="https://i.logos-download.com/114580/33731-s1280-dc5e24000a10ff9e1f66463e6b20e001.png/SciFi_Logo_2026-s1280.png" tvg-id="SciFi.fr@HD" group-title="Cinéma & +",SciFi (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
