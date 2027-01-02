@@ -336,7 +336,7 @@ async function isIptvOrgStreamAlive(streamUrl) {
     });
     if (!res.ok) return false;
     const text = await res.text();
-    return text.includes("#EXTM3U") || text.includes("#EXTINF") || res.status === 200;
+    return text.includes("#EXTM3U") || text.includes("#EXTINF");
   } catch {
     return false;
   } finally {
@@ -616,7 +616,7 @@ export default {
     }
 
     // 7. Route IPTV-org avec renouvellement automatique
-    const iptvOrgMatch = pathname.match(/^\/iptvorg\/([a-z0-9._-]+)\.m3u8$/i);
+    const iptvOrgMatch = pathname.match(/^\/iptvorg\/([a-z0-9._@-]+)\.m3u8$/i);
     if (iptvOrgMatch) {
       const channelId = decodeURIComponent(iptvOrgMatch[1]);
       const resolvedUrl = await resolveIptvOrgChannel(channelId, env);
